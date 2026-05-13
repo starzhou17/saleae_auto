@@ -1,0 +1,4 @@
+﻿interface:
+  display_name: "Saleae Auto"
+  short_description: "Automate Saleae Logic captures and STM32 HRTIM waveform checks."
+  default_prompt: "Use this skill to verify Saleae/CMSIS-DAP devices, capture CH0-CH3 through Saleae Logic, and analyze STM32 HRTIM PWM waveforms."
